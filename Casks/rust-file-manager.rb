@@ -1,9 +1,9 @@
 cask "rust-file-manager" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.9.0"
-  sha256 arm:   "3b34e9d8b608e5ae0465ebe3d33739b10f3a0845cc04242a03507e07d00af22f",
-         intel: "b561c45ffe78d36bc8c2060dbf2aab1711c43446d639d7e2069908cfc2407b19"
+  version "0.10.0"
+  sha256 arm:   "0a4cfff288bd0f85ba6c60537dc24428367ee1599d97bcb9111349c7349c1a43",
+         intel: "18e7cd3113d51a14a58994f01b5d9d1ccd2e035b0c655e8dc1e11a2f6118f9ab"
 
   url "https://github.com/twasa/rust_file_manager/releases/download/v#{version}/Rust.File.Manager_#{version}_#{arch}.dmg"
   name "Rust File Manager"
