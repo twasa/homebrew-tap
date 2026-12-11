@@ -1,11 +1,11 @@
 cask "rust-file-manager" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.10.1"
-  sha256 arm:   "c43fe20edbb6996172d1e0c1e14ef18c269718eefff68676777b41d0dc258ee5",
-         intel: "3c0d8ad115e05770bbd4bd7c60c5169361251079789641c66202f05048093278"
+  version "0.11.0"
+  sha256 arm:   "6ea105e7317c328095dac757d3550c0e97b2fcdc026613b34d89d9d9548a06f0",
+         intel: "a5631ffb91a5168a8d20eb65a5d64faf574b93129c9fc470263226138c30530b"
 
-  url "https://github.com/twasa/rust_file_manager/releases/download/v#{version}/Rust.File.Manager_#{version}_#{arch}.dmg"
+  url "https://github.com/twasa/rust_file_manager/releases/download/v#{version}/Rust.File.Manager_#{version}_macos_#{arch}.dmg"
   name "Rust File Manager"
   desc "Cross-platform high-performance file manager built with Rust and Tauri 2"
   homepage "https://github.com/twasa/rust_file_manager"
